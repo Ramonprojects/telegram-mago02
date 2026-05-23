@@ -42,7 +42,7 @@
     function wireButtons(){                                                                                                                                                    
       document.querySelectorAll("[data-trackpanel]").forEach(function(el){                                                                                                       
         var q=new URLSearchParams(getUtms()).toString();
-        var fallback="https://t.me/+-HTW8oHjvf0xZWYx";                                                                                                                           
+        var fallback="https://t.me/+J7_FvBysPS0xNzQx";                                                                                                                           
         var params=(q?q+"&":"")+"fallback="+encodeURIComponent(fallback);                                                                                                      
         el.href=R+"?"+params;             
         el.addEventListener("click",function(){
